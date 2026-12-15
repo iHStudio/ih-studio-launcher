@@ -1,10 +1,10 @@
 {
   "items": [
-    { "name": "BTL", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true },
-    { "name": "Cobblemon H", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true },
-    { "name": "Hardcore H", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true },
-    { "name": "GTA 6 en Minecraft", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true },
-    { "name": "La cena de Nochebuena", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true },
-    { "name": "Grassland", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true }
+    { "name": "BTL", "description": "Un Battle Royale Epico y desarollado por iH Gaminhs", "price": null, "cover": null, "code": null, "url": null, "soon": true, "ram": 8 },
+    { "name": "Cobblemon H", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true, "ram": 9 },
+    { "name": "Hardcore H", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true, "ram": 8 },
+    { "name": "GTA 6 en Minecraft", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true, "ram": 12 },
+    { "name": "La cena de Nochebuena", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true, "ram": 7 },
+    { "name": "Grassland", "description": "Muy pronto en iH Studio.", "price": null, "cover": null, "code": null, "url": null, "soon": true, "ram": 12 }
   ]
 }
