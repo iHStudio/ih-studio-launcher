@@ -69,6 +69,18 @@
       "url": null,
       "soon": true,
       "ram": 8
+    },
+    {
+      "name": "Grimbal",
+      "description": "Creado por FoviStudios",
+      "price": null,
+      "cover": "https://raw.githubusercontent.com/iHStudio/ih-studio-launcher/main/store/Grimbal_portada.png?v=1797781662430",
+      "repo": "grimbal",
+      "url": null,
+      "soon": true,
+      "ram": 9,
+      "discord": "https://discord.gg/9DaGNVk9wu",
+      "affiliate": "FoviStudios Afiliado con iH Studio"
     }
   ]
 }
