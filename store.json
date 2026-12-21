@@ -63,14 +63,14 @@
       "affiliate": "Drenoxz"
     },
     {
-      "name": "Grimbal",
+      "name": "Grimbral",
       "description": "Creado por FoviStudios",
       "price": null,
-      "cover": "https://raw.githubusercontent.com/iHStudio/ih-studio-launcher/main/store/Grimbal_portada.png?v=1797781662430",
+      "cover": "https://raw.githubusercontent.com/iHStudio/ih-studio-launcher/main/store/Grimbral_portada.png?v=1797823738048",
       "repo": "grimbal",
       "url": null,
       "soon": true,
-      "ram": 9,
+      "ram": 4,
       "discord": "https://discord.gg/9DaGNVk9wu",
       "affiliate": "FoviStudios"
     }
