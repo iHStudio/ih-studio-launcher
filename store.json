@@ -4,7 +4,7 @@
       "name": "BTL",
       "description": "Un Battle Royale Epico y desarollado por iH Gaminhs",
       "price": null,
-      "cover": null,
+      "cover": "https://raw.githubusercontent.com/iHStudio/ih-studio-launcher/main/store/BTL_portada.png?v=1797820165607",
       "repo": "btlcwakwdzhojoumktgvg",
       "url": null,
       "soon": true,
