@@ -57,10 +57,11 @@
       "cover": "https://raw.githubusercontent.com/iHStudio/ih-studio-launcher/main/store/LifeSteal_portada.jpg?v=1797724835433",
       "repo": "lifesteal",
       "url": null,
-      "soon": true,
+      "soon": false,
       "ram": 8,
       "discord": "https://discord.gg/ssCsDrsfPr",
-      "affiliate": "Drenoxz"
+      "affiliate": "Drenoxz",
+      "hidden": true
     },
     {
       "name": "Grimbral",
