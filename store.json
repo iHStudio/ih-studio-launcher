@@ -74,6 +74,17 @@
       "ram": 4,
       "discord": "https://discord.gg/9DaGNVk9wu",
       "affiliate": "FoviStudios"
+    },
+    {
+      "name": "Virtual Escape",
+      "description": "Hecho por Drenoxz y iH",
+      "price": null,
+      "cover": "https://raw.githubusercontent.com/iHStudio/ih-studio-launcher/main/store/Virtual%20Escape_portada.png?v=1798328458748",
+      "repo": "virtualescape",
+      "url": null,
+      "soon": true,
+      "discord": "https://discord.gg/q9DYqZYBw",
+      "affiliate": "Drenoxz"
     }
   ]
 }
