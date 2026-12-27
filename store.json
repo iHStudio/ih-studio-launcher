@@ -83,9 +83,10 @@
       "cover": "https://raw.githubusercontent.com/iHStudio/ih-studio-launcher/main/store/Virtual%20Escape_portada.png?v=1798328458748",
       "repo": "virtualescape",
       "url": null,
-      "soon": true,
+      "soon": false,
       "discord": "https://discord.gg/q9DYqZYBw",
-      "affiliate": "Drenoxz"
+      "affiliate": "Drenoxz",
+      "hidden": true
     }
   ]
 }
