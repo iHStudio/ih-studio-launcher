@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "name": "¡Launcher Disponible para todos!",
+      "description": "El launcher es ha Publicado en la pagina de iH Studio y todos los usuarios la pueden descargar en sus Dispositivos Windows y macOS",
+      "image": "desarrollo/launcher-disponible-para-todos-20261227174528.png",
+      "date": "27 dic 2026"
+    },
+    {
       "name": "Launcher disponible en macOS",
       "description": "Ahora el Launcher desde la 1.0.19 es compatible con macOS\nVersión: 1.0.19\nCompatibilidad desde ahora: Windows y macOS",
       "image": "desarrollo/launcher-disponible-en-macos-20261221022405.png",
