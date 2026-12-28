@@ -87,6 +87,17 @@
       "discord": "https://discord.gg/q9DYqZYBw",
       "affiliate": "Drenoxz",
       "hidden": true
+    },
+    {
+      "name": "test evento",
+      "description": "",
+      "price": null,
+      "cover": "https://raw.githubusercontent.com/iHStudio/ih-studio-launcher/main/store/test%20evento_portada.png?v=1798486895455",
+      "repo": "testevento",
+      "url": null,
+      "soon": false,
+      "hidden": true,
+      "ram": 7
     }
   ]
 }
