@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "name": "Launcher disponible para Linux",
+      "description": "Ahora el launcher estará disponible para Linux\nVersión: 1.0.23",
+      "image": "desarrollo/launcher-disponible-para-linux-20261229163442.png",
+      "date": "29 dic 2026"
+    },
+    {
       "name": "¡Launcher Disponible para todos!",
       "description": "El launcher es ha Publicado en la pagina de iH Studio y todos los usuarios la pueden descargar en sus Dispositivos Windows y macOS",
       "image": "desarrollo/launcher-disponible-para-todos-20261227174528.png",
